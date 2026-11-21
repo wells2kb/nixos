@@ -1,0 +1,18 @@
+. {
+  background-color: black;
+  color: white;
+  font-family: "ComicShannsMono Nerd Font Mono";
+}
+
+#workspaces button {
+  padding: 0 5px;
+  color: grey;
+}
+
+#workspaces button.focused, #workspaces button.active {
+  color: white;
+}
+
+.modules-right > * > * {
+  padding-left: 30px;
+}

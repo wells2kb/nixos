@@ -1,0 +1,7 @@
+indicator-idle-visible
+
+color=000000
+ring-color=ffffff
+key-hl-color=000000
+ring-ver-color=ffffff
+inside-ver-color=ffffff
