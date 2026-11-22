@@ -24,10 +24,8 @@
   environment.systemPackages = with pkgs; [
     gnumake
     git
-    neovim
     ripgrep
     fzf
-    unzip
     brightnessctl
     ffmpeg
 

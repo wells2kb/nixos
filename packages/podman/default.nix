@@ -5,8 +5,7 @@
 
 
   systemd.tmpfiles.rules = [
-    "D /home/${userName}/.config/containers - ${userName}"
-    "L+ /home/${userName}/.config/containers/policy.json - ${userName} - - ${./policy.json}"
+    "L+ /home/${userName}/.config/containers - ${userName} - - ${./.}"
   ];
 }
 
