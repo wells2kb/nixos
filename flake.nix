@@ -7,11 +7,11 @@
   outputs = { self, nixpkgs, ... }@inputs:
     let
       userName = "kaleb";
-      configPath = "/etc/nixos";
+      packagesPath = "/etc/nixos/packages";
     in
     {
       nixosConfigurations."${userName}" = nixpkgs.lib.nixosSystem {
-        specialArgs = { inherit inputs; inherit userName; inherit configPath; };
+        specialArgs = { inherit inputs; inherit userName; inherit packagesPath; };
         modules = [
           ./configuration.nix
           ({ config, pkgs, ... }: {

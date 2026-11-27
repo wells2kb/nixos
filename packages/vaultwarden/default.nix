@@ -1,7 +1,7 @@
-{ configPath, ... }:
+{ packagesPath, ... }:
 
 let
-  backupDir = "${configPath}/packages/vaultwarden/backup";
+  backupDir = "${packagesPath}/vaultwarden/backup";
 in
 {
   services.vaultwarden = {

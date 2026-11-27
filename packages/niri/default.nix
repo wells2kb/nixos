@@ -1,4 +1,4 @@
-{ pkgs, userName, ... }:
+{ pkgs, userName, packagesPath, ... }:
 
 {
   environment.systemPackages = [ pkgs.niri ];
@@ -16,6 +16,6 @@
   systemd.user.services.niri.enableDefaultPath = false;
 
   systemd.tmpfiles.rules = [
-    "L+ /home/${userName}/.config/niri - ${userName} - - ${./.}"
+    "L+ /home/${userName}/.config/niri - ${userName} - - ${packagesPath}/niri"
   ];
 }
